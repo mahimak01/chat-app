@@ -1,0 +1,190 @@
+ body {
+   margin: 0;
+   padding: 0;
+   background: #ece5dd;
+
+ }
+ .header {
+   background-color: #f3f3f3;
+ }
+ .sidebar {
+position:absolute;
+top: 40px;
+bottom:0;
+   background: #f3f3f3;
+   transition: width 0.3s ease;
+   overflow: hidden;
+left:0;
+z-index: 1;
+ }
+
+ .sidebar.collapsed {
+   width: 13%;
+
+ }
+ .sidebar:not(.collapsed) .label {
+     display: none;
+  
+ }
+ .sidebar .item:hover {
+   color: green;
+ }
+
+ .middle-sidebar {
+   width: 28%;
+   background: white;
+margin-left: 78px;
+  overflow-y: auto;
+
+ }
+ .chat-header {
+   background: white;
+   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+ }
+ .chat-body {
+   flex: 1;
+   background-image: url("images/Easy\ Doodle\ Art.jpeg");
+   background-size: contain;
+  flex: 1;
+  overflow-y: auto;
+}
+.list-group {
+overflow-y: auto;
+
+max-height: 70vh;    
+  
+}
+.list-group-item {
+  margin: 10px 0px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1); 
+}
+.delete{
+  font-size: 10px;
+}
+ .message {
+   padding: 10px 14px;
+   border-radius: 7.5px;
+   margin-bottom: 8px;
+   max-width: 60%;
+   clear: both;
+   line-height: 1.4;
+   position: relative;
+ }
+ .message.received {
+   background: #fff;
+ }
+ .message.sent {
+   background: #dcf8c6;
+ }
+ .message .time {
+   font-size: 0.75rem;
+   color: #999;
+ }
+ .chat-input {
+   background: #f3f3f3;
+ }
+ .chat-input input {
+   flex: 1;
+ }
+ .right-sidebar {
+   flex: 1;
+   background-color: rgb(244, 242, 239);
+   height: 93vh;
+   
+ }
+ .chat-container {
+   height: 100%;
+   
+ }
+ .chat-item:hover {
+   background-color: #f8f9fa;
+ }
+ .message .btn-delete {
+  display: none;
+}
+.message:hover .btn-delete {
+  display: block;
+}
+.delete-msg{
+  position:absolute;
+   top:60px; 
+   right:10px; cursor:pointer;
+}
+.resultsWrapper {
+  padding: 10px;
+}
+body.dark-mode {
+  background-color: #121212;
+  color: #ffffff;
+}
+body.dark-mode .header,
+body.dark-mode .sidebar,
+body.dark-mode .darkModeICon
+{ background-color: #222222;
+  color: #ffffff !important;
+}
+body.dark-mode .chat-header,
+body.dark-mode .chat-input,
+body.dark-mode .right-sidebar,
+body.dark-mode .middle-sidebar,
+body.dark-mode .list-group-item
+ {
+  background-color: #333232 !important;
+  color: #ffffff !important;
+  border-color: #333232;
+}
+body.dark-mode .list-group-item:hover{
+  background-color: #403f3f !important;
+}
+body.dark-mode ::placeholder,body.dark-mode .rightDarkIcon {
+  color: #ffffff!important;
+}
+body.dark-mode .form-control,
+body.dark-mode input
+ {
+  background-color: #2c2c2c !important;
+  color: #ffffff !important;
+}
+body.dark-mode .message.message.sent{
+background-color: #403f3f !important;
+}
+body.dark-mode .message.message.message.received{
+  background-color: rgb(36, 126, 94)!important;
+}
+body.dark-mode .chat-body{
+   flex: 1;
+   background-image: url("images/Whatsapp\ Chat\ Wallpaper\ Aesthetic\ Dark.jpeg");
+   background-size: contain;
+  flex: 1;
+  overflow-y: auto;
+}
+mark {
+  background-color: rgba(255, 255, 0, 0.4); /* Softer yellow */
+  border-radius: 3px;
+}
+
+
+
+@media (max-width: 600px) {
+.sidebar {
+position:absolute;
+top:45px;
+bottom:60%;
+   background: #f3f3f3;
+   transition: width 0.3s ease;
+   overflow: hidden;
+left:0;
+z-index: 1;
+ }
+
+}
+
+
+
+
+
+
+
+
+
+ 
